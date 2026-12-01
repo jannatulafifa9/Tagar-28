@@ -1,10 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jannatul Mawa Afshin | Portfolio</title>
 
-<title>Afshin | Skills & Interests</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
 <style>
 * {
@@ -15,15 +17,16 @@
 }
 
 body {
-    font-family: 'Poppins', Arial, sans-serif;
-    background: #f7f5fc;
-    color: #292743;
+    font-family: 'DM Sans', sans-serif;
+    background: #fbfaf7;
+    color: #20283a;
+    line-height: 1.7;
 }
 
 header {
-    background: #191831;
+    background: #17243b;
     color: white;
-    padding: 22px 8%;
+    padding: 20px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -33,29 +36,31 @@ header {
 .logo {
     font-size: 25px;
     font-weight: bold;
-    color: #d4c2ff;
+    color: #c9b9ed;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 9px;
+    margin: 10px;
     font-size: 14px;
 }
 
 nav a:hover {
-    color: #c5aaff;
+    color: #c9b9ed;
 }
 
+/* HOME */
+
 .hero {
-    padding: 85px 8%;
-    min-height: 85vh;
+    min-height: 90vh;
+    padding: 70px 8%;
     display: flex;
     align-items: center;
     justify-content: space-around;
-    gap: 35px;
+    gap: 40px;
     flex-wrap: wrap;
-    background: linear-gradient(130deg, #e9e4fa, #faf9ff);
+    background: linear-gradient(130deg, #f1ecfa, #fbfaf7);
 }
 
 .hero-text {
@@ -63,49 +68,51 @@ nav a:hover {
 }
 
 .hero-text small {
-    color: #8168bd;
+    color: #8069ad;
     letter-spacing: 4px;
     font-weight: bold;
 }
 
 .hero h1 {
-    font-size: clamp(40px, 6vw, 58px);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 58px);
+    color: #17243b;
     margin: 20px 0;
-    color: #25223f;
 }
 
 .hero h1 span {
-    color: #866cc5;
+    color: #8069ad;
 }
 
 .hero p {
-    color: #626078;
+    color: #687184;
     line-height: 1.9;
-    font-size: 16px;
     margin-bottom: 25px;
 }
 
 .btn {
     display: inline-block;
-    padding: 13px 28px;
-    background: #7860b7;
+    padding: 13px 27px;
+    background: #17243b;
     color: white;
     text-decoration: none;
     border-radius: 30px;
 }
 
 .btn:hover {
-    background: #272345;
+    background: #8069ad;
 }
 
 .profile {
-    width: 290px;
-    height: 370px;
+    width: 300px;
+    height: 400px;
     object-fit: cover;
     border: 7px solid white;
-    border-radius: 150px 150px 25px 25px;
-    box-shadow: 0 15px 40px #29274330;
+    border-radius: 160px 160px 25px 25px;
+    box-shadow: 0 15px 40px #17243b30;
 }
+
+/* GENERAL SECTIONS */
 
 section {
     padding: 75px 8%;
@@ -113,22 +120,56 @@ section {
 
 .heading {
     text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #17243b;
     margin-bottom: 15px;
-    font-size: 34px;
-    color: #292542;
 }
 
 .subtitle {
     text-align: center;
-    color: #77738d;
+    color: #687184;
     margin-bottom: 40px;
-    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about {
+    background: white;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #687184;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.detail {
+    background: #f1ecfa;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.detail h3 {
+    color: #8069ad;
+    margin-bottom: 8px;
 }
 
 /* SKILLS */
 
 .skills {
-    background: white;
+    background: #f5f2fa;
 }
 
 .grid {
@@ -138,92 +179,89 @@ section {
 }
 
 .card {
-    background: #f4f1fc;
-    padding: 30px 23px;
+    background: white;
+    padding: 28px;
     border-radius: 18px;
+    border: 1px solid #e8e4ef;
     transition: .3s;
-    border: 1px solid #eae5f6;
 }
 
 .card:hover {
     transform: translateY(-7px);
-    box-shadow: 0 10px 25px #28234515;
+    box-shadow: 0 15px 35px #17243b18;
 }
 
-.card .emoji {
-    font-size: 34px;
+.icon {
+    font-size: 35px;
 }
 
 .card h3 {
-    margin: 15px 0 10px;
-    color: #7158ac;
+    color: #8069ad;
+    margin: 14px 0 10px;
 }
 
 .card p {
-    color: #656177;
-    line-height: 1.8;
+    color: #687184;
     font-size: 14px;
+    line-height: 1.8;
 }
 
 /* INTERESTS */
 
 .interests {
-    background: #eeebf8;
+    background: white;
 }
 
 .interest-card {
-    background: white;
-    border-radius: 18px;
-    padding: 28px;
+    background: #f1ecfa;
+    padding: 25px;
+    border-radius: 17px;
     text-align: center;
     transition: .3s;
 }
 
 .interest-card:hover {
-    transform: translateY(-6px);
-    background: #faf8ff;
+    transform: translateY(-5px);
 }
 
 .interest-card h3 {
-    color: #735bb1;
+    color: #8069ad;
     margin: 12px 0;
 }
 
 .interest-card p {
-    color: #666277;
-    line-height: 1.8;
+    color: #687184;
     font-size: 14px;
 }
 
 /* PERSONALITY */
 
 .personality {
-    background: white;
+    background: #f5f2fa;
     text-align: center;
 }
 
 .personality p {
-    max-width: 760px;
+    max-width: 780px;
     margin: auto;
-    color: #656177;
+    color: #687184;
     line-height: 2;
-    font-size: 16px;
 }
 
-/* GOALS */
+/* VISION */
 
-.goals {
-    background: #24213f;
+.vision {
+    background: #17243b;
     color: white;
     text-align: center;
 }
 
-.goals .heading {
-    color: #e0d3ff;
+.vision .heading {
+    color: #c9b9ed;
 }
 
-.goals p {
-    max-width: 700px;
+.vision p {
+    max-width: 750px;
     margin: auto;
     line-height: 2;
     color: #ddd9ec;
@@ -232,7 +270,7 @@ section {
 /* FOOTER */
 
 footer {
-    background: #191831;
+    background: #101b2d;
     color: white;
     text-align: center;
     padding: 25px;
@@ -255,7 +293,7 @@ footer {
 
     .profile {
         width: 250px;
-        height: 320px;
+        height: 330px;
     }
 }
 </style>
@@ -268,44 +306,90 @@ footer {
 
     <nav>
         <a href="#home">Home</a>
+        <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#interests">Interests</a>
-        <a href="#personality">About</a>
-        <a href="#goals">Goals</a>
+        <a href="#vision">Vision</a>
     </nav>
 </header>
 
-<!-- HOME -->
+<!-- HOME SECTION -->
 
 <div class="hero" id="home">
 
     <div class="hero-text">
 
-        <small>MY PERSONAL SPACE</small>
+        <small>WELCOME TO MY PORTFOLIO</small>
 
-        <h1>Discovering My
-        <span>World.</span></h1>
+        <h1>Hello, I'm <span>Jannatul Mawa Afshin</span></h1>
 
         <p>
-        Hello! I am Jannatul Mawa Afshin, a Class Eleven
-        student who believes in learning, creativity and
-        continuous self-development.
+        A curious learner, an aspiring individual and
+        an enthusiast of knowledge. I find inspiration
+        in languages, science, recitation and the
+        mysteries of the universe.
 
-        This space reflects my skills, interests,
-        aspirations and the things that inspire me.
+        Welcome to my personal space!
         </p>
 
-        <a href="#skills" class="btn">
-        Explore My World
-        </a>
+        <a href="#about" class="btn">Discover More</a>
 
     </div>
 
-    <img src="https://github.com/jannatulafifa9/Tagar-28/blob/main/IMG_20260813_233737.png"
+    <img src="assets/https://github.com/jannatulafifa9/Tagar-28/blob/main/IMG_20260813_233737.png"
     alt="Jannatul Mawa Afshin"
     class="profile">
 
 </div>
+
+<!-- ABOUT ME -->
+
+<section class="about" id="about">
+
+    <h2 class="heading">About Me</h2>
+
+    <p class="about-content">
+    I am Jannatul Mawa Afshin, currently studying
+    in Class Eleven. I believe that learning goes
+    beyond textbooks and examinations. I enjoy
+    exploring different fields of knowledge,
+    developing new abilities and discovering
+    unfamiliar concepts.
+
+    From learning new languages to understanding
+    the laws of physics and exploring astronomy,
+    I am always fascinated by opportunities
+    to expand my knowledge.
+
+    I believe curiosity is the beginning of
+    every meaningful discovery.
+    </p>
+
+    <div class="details">
+
+        <div class="detail">
+            <h3>Name</h3>
+            <p>Jannatul Mawa Afshin</p>
+        </div>
+
+        <div class="detail">
+            <h3>Class</h3>
+            <p>Eleven</p>
+        </div>
+
+        <div class="detail">
+            <h3>Roll</h3>
+            <p>314</p>
+        </div>
+
+        <div class="detail">
+            <h3>Form</h3>
+            <p>Tagar</p>
+        </div>
+
+    </div>
+
+</section>
 
 <!-- SKILLS -->
 
@@ -314,63 +398,68 @@ footer {
     <h2 class="heading">My Skills</h2>
 
     <p class="subtitle">
-    The abilities I have developed and the ones
-    I am continuously working to improve.
+    Abilities and areas I love exploring and developing.
     </p>
 
     <div class="grid">
 
         <div class="card">
-            <div class="emoji">✍️</div>
-            <h3>Creative Writing</h3>
-            <p>
-            Expressing thoughts, ideas and imagination
-            through meaningful words and writing.
-            </p>
-        </div>
-
-        <div class="card">
-            <div class="emoji">📚</div>
-            <h3>Academic Learning</h3>
-            <p>
-            Understanding concepts, exploring subjects
-            and developing knowledge through learning.
-            </p>
-        </div>
-
-        <div class="card">
-            <div class="emoji">🧩</div>
-            <h3>Problem Solving</h3>
-            <p>
-            Exploring logical approaches and finding
-            solutions to challenging questions.
-            </p>
-        </div>
-
-        <div class="card">
-            <div class="emoji">💻</div>
-            <h3>Digital Creativity</h3>
-            <p>
-            Exploring website development, digital
-            platforms and creative technologies.
-            </p>
-        </div>
-
-        <div class="card">
-            <div class="emoji">🌍</div>
+            <div class="icon">🌍</div>
             <h3>Language Learning</h3>
             <p>
-            Exploring new languages and developing
-            communication skills.
+            Learning new languages, exploring vocabulary,
+            pronunciation and discovering different
+            linguistic structures.
             </p>
         </div>
 
         <div class="card">
-            <div class="emoji">🎨</div>
-            <h3>Creative Thinking</h3>
+            <div class="icon">🎙️</div>
+            <h3>Recitation</h3>
             <p>
-            Looking at ideas from different perspectives
-            and exploring imaginative possibilities.
+            Appreciating the art of recitation through
+            pronunciation, fluency, expression
+            and voice modulation.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚛️</div>
+            <h3>Physics</h3>
+            <p>
+            Exploring physical laws, understanding
+            natural phenomena and solving
+            conceptual problems.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌌</div>
+            <h3>Astronomy</h3>
+            <p>
+            Exploring celestial objects, galaxies,
+            planets, stars and the fascinating
+            mysteries of space.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🧠</div>
+            <h3>Analytical Thinking</h3>
+            <p>
+            Enjoying logical reasoning, examining
+            ideas and understanding problems
+            from different perspectives.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">✍️</div>
+            <h3>Communication</h3>
+            <p>
+            Expressing thoughts, sharing knowledge
+            and communicating ideas through
+            words and presentations.
             </p>
         </div>
 
@@ -385,63 +474,65 @@ footer {
     <h2 class="heading">My Interests</h2>
 
     <p class="subtitle">
-    Things that capture my curiosity and make learning
-    an exciting journey.
+    The things that inspire my curiosity.
     </p>
 
     <div class="grid">
 
         <div class="interest-card">
-            <div class="emoji">📖</div>
-            <h3>Literature & Writing</h3>
+            <div class="icon">📚</div>
+            <h3>Literature</h3>
             <p>
-            Exploring literature, meaningful expressions,
-            poetry and the beauty of language.
+            Exploring books, poetry, language
+            and meaningful expressions.
             </p>
         </div>
 
         <div class="interest-card">
-            <div class="emoji">🇰🇷</div>
-            <h3>Diverse Language</h3>
+            <div class="icon">🇰🇷</div>
+            <h3>Korean Language</h3>
             <p>
-            Discovering vocabulary,
-            pronunciation and language structure.
+            Discovering Hangul, vocabulary,
+            pronunciation and Korean culture.
             </p>
         </div>
 
         <div class="interest-card">
-            <div class="emoji">🔬</div>
-            <h3>Science & Discovery</h3>
+            <div class="icon">🔭</div>
+            <h3>Space Exploration</h3>
             <p>
-            Understanding scientific concepts and
-            exploring how the world works.
+            Learning about the universe,
+            astronomical discoveries and
+            celestial phenomena.
             </p>
         </div>
 
         <div class="interest-card">
-            <div class="emoji">🌐</div>
+            <div class="icon">💻</div>
             <h3>Technology</h3>
             <p>
-            Exploring websites, coding, digital
-            creativity and technological innovations.
+            Exploring digital creativity,
+            website development and
+            technological innovations.
             </p>
         </div>
 
         <div class="interest-card">
-            <div class="emoji">🎭</div>
-            <h3>Art & Creativity</h3>
+            <div class="icon">🔬</div>
+            <h3>Scientific Discovery</h3>
             <p>
-            Appreciating visual creativity, aesthetics
-            and artistic expression.
+            Understanding scientific theories,
+            experiments and discoveries.
             </p>
         </div>
 
         <div class="interest-card">
-            <div class="emoji">🌱</div>
+            <div class="icon">🌱</div>
             <h3>Personal Growth</h3>
             <p>
-            Learning new things, discovering ideas
-            and continuously improving myself.
+            Developing knowledge, learning
+            new skills and discovering
+            new possibilities.
             </p>
         </div>
 
@@ -449,45 +540,52 @@ footer {
 
 </section>
 
-<!-- ABOUT MY PERSONALITY -->
+<!-- PERSONALITY -->
 
-<section class="personality" id="personality">
+<section class="personality">
 
-    <h2 class="heading">A Little About Me</h2>
+    <h2 class="heading">My Philosophy</h2>
 
     <p>
-    I believe that every individual has a unique perspective
-    and an endless capacity to learn. I enjoy exploring
-    different subjects, expressing ideas and discovering
-    unfamiliar concepts. I value curiosity, creativity,
-    knowledge and personal development. For me, learning
-    is not limited to textbooks; it is a continuous journey
-    of discovering the world and understanding myself.
+    I believe that knowledge has no boundaries.
+    Every language introduces a new perspective,
+    every scientific discovery opens another door,
+    and every experience offers an opportunity
+    to grow. I aspire to remain curious,
+    thoughtful and passionate about learning
+    throughout my life.
     </p>
 
 </section>
 
-<!-- GOALS -->
+<!-- FUTURE VISION -->
 
-<section class="goals" id="goals">
+<section class="vision" id="vision">
 
-    <h2 class="heading">My Future Aspirations</h2>
+    <h2 class="heading">My Vision & Aspirations</h2>
 
     <p>
-    My ambition is to become a knowledgeable, independent
-    and capable individual. I want to expand my skills,
-    explore new opportunities, embrace challenges and
-    turn my curiosity into meaningful achievements.
-    I believe that growth begins with the willingness
-    to learn and the courage to explore.
+    My ambition is to become a knowledgeable,
+    independent and capable individual.
+    I want to explore different fields,
+    strengthen my abilities and embrace
+    opportunities that challenge me to grow.
+
+    I believe that every great achievement
+    begins with curiosity, dedication
+    and the courage to learn.
     </p>
 
 </section>
 
 <footer>
-    <p>Jannatul Mawa Afshin | Class Eleven | Roll: 314</p>
-    <p>Form: Tagar</p>
-    <p>© 2026 | A journey of learning and creativity ♡</p>
+
+    <p>Jannatul Mawa Afshin</p>
+
+    <p>Class Eleven | Roll 314 | Form Tagar</p>
+
+    <p>© 2026 | Learning, Exploring & Growing ♡</p>
+
 </footer>
 
 </body>
